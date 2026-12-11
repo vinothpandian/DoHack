@@ -35,7 +35,7 @@
     "truffle-contract": "^4.0.31",
     "url-loader": "^0.5.9",
     "web3": "^4.16.0",
-    "webpack": "^3.6.0",
+    "webpack": "^5.113.0",
     "webpack-dev-server": "^6.1.0"
   },
   "dependencies": {
